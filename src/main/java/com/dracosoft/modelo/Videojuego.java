@@ -46,4 +46,23 @@ public class Videojuego {
     }
 
 
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+    public void setPrecio(double precio) {
+        this.precio = precio;
+    }
+    public void setDesarrollador(String desarrollador) {
+        this.desarrollador = desarrollador;
+    }
+    public void setGenero(String genero) {
+        this.genero = genero;
+    }
+    public void setAnioLanzamiento(int anioLanzamiento) {
+        this.anioLanzamiento = anioLanzamiento;
+    }
+    public void setJugable(boolean jugable) {
+        this.jugable = jugable;
+    }
+
 }
