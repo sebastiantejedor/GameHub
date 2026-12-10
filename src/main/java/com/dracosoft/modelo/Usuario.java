@@ -4,10 +4,13 @@ public class Usuario {
 
     private String nombre;
     private Videojuego videojuegoFavorito;
+    private Biblioteca biblioteca;
+
 
     public Usuario(String nombre, Videojuego videojuegoFavorito) {
         this.nombre = nombre;
         this.videojuegoFavorito = videojuegoFavorito;
+        this.biblioteca = new Biblioteca();
     }
 
     public String mostrarPerfil() {
@@ -21,5 +24,10 @@ public class Usuario {
             System.out.println("Error: el videojuego no puede ser nulo.");
         }
     }
+
+    public Biblioteca getBiblioteca() {
+        return biblioteca;
+    }
+
 
 }
