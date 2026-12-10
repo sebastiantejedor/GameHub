@@ -26,41 +26,69 @@ public class Videojuego {
 
     }
 
+
     public String getNombre() {
         return nombre;
     }
+
     public String getDesarrollador() {
         return desarrollador;
     }
+
     public String getGenero() {
         return genero;
     }
+
     public double getPrecio() {
         return precio;
     }
+
     public int getAnioLanzamiento() {
         return anioLanzamiento;
     }
+
     public boolean isJugable() {
         return jugable;
     }
 
 
     public void setNombre(String nombre) {
-        this.nombre = nombre;
+
+        if (nombre != null && !nombre.isBlank()) {
+            this.nombre = nombre;
+        } else {
+            System.out.println("Error: el nombre no puede estar vacío.");
+        }
+
     }
+
     public void setPrecio(double precio) {
-        this.precio = precio;
+
+        if (precio >= 0) {
+            this.precio = precio;
+        } else {
+            System.out.println("Error: el precio no puede ser negativo.");
+        }
+
     }
+
     public void setDesarrollador(String desarrollador) {
         this.desarrollador = desarrollador;
     }
+
     public void setGenero(String genero) {
         this.genero = genero;
     }
+
     public void setAnioLanzamiento(int anioLanzamiento) {
-        this.anioLanzamiento = anioLanzamiento;
+
+        if (anioLanzamiento > 0) {
+            this.anioLanzamiento = anioLanzamiento;
+        } else {
+            System.out.println("Error: el año de lanzamiento no puede ser negativo.");
+        }
     }
+
     public void setJugable(boolean jugable) {
         this.jugable = jugable;
     }
