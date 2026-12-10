@@ -51,6 +51,35 @@ public class Videojuego {
         return jugable;
     }
 
+    public void aplicarDescuento(double porcentaje) {
+
+        double descuento = precio * porcentaje / 100;
+        precio = precio - descuento;
+
+    }
+
+    public double calcularPrecioConDescuento(double porcentaje) {
+
+        double descuento = precio * porcentaje / 100;
+
+        return precio - descuento;
+
+    }
+
+    public boolean esGratis() {
+        return precio == 0;
+    }
+
+    public void mostrarInformacion() {
+
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Desarrollador: " + desarrollador);
+        System.out.println("Género: " + genero);
+        System.out.println("Precio: " + precio);
+        System.out.println("Año de lanzamiento: " + anioLanzamiento);
+        System.out.println("¿Es jugable?: " + jugable);
+
+    }
 
     public void setNombre(String nombre) {
 
