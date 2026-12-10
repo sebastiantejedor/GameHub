@@ -52,10 +52,12 @@ public class Videojuego {
     }
 
     public void aplicarDescuento(double porcentaje) {
-
-        double descuento = precio * porcentaje / 100;
-        precio = precio - descuento;
-
+        if (porcentaje >= 0 && porcentaje <= 100) {
+            double descuento = precio * porcentaje / 100;
+            precio = precio - descuento;
+        } else {
+            System.out.println("Error: el descuento debe estar entre 0 y 100.");
+        }
     }
 
     public double calcularPrecioConDescuento(double porcentaje) {
