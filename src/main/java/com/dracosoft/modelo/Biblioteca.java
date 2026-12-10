@@ -41,19 +41,28 @@ public class Biblioteca {
             System.out.println("La biblioteca está vacía.");
         } else {
             for (Videojuego videojuego : videojuegos) {
-                System.out.println(videojuego.getNombre());
+                videojuego.mostrarInformacion();
             }
         }
     }
 
-    public boolean buscarVideojuego(String nombre) {
+    public Videojuego buscarVideojuego(String nombre) {
         for (Videojuego videojuego : videojuegos) {
             if (videojuego.getNombre().equalsIgnoreCase(nombre)) {
-                return true;
+                return videojuego;
             }
         }
+        return null;
+    }
 
-        return false;
+    public void eliminarVideojuegoPorNombre(String nombre) {
+        Videojuego videojuego = buscarVideojuego(nombre);
+
+        if (videojuego != null) {
+            eliminarVideojuego(videojuego);
+        } else {
+            System.out.println("Videojuego no encontrado.");
+        }
     }
 
 }
